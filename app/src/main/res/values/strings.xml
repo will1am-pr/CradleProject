@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Cradle Project</string>
+
+//
+    res/values-sw/strings.xml        # Swahili
+    res/values-tr/strings.xml        # Turkana
+    res/values-es/strings.xml        # Spanish
+    res/values-fr/strings.xml        # French
+    res/values-ar/strings.xml        # Arabic
+    res/values-zh/strings.xml        # Chinese
+//
+
+    <string name="welcome">Karibu Cradle 🌿</string>
+    <string name="catch_phrase">The Oasis in the Desert</string>
+
+    <!-- Sections -->
+    <string name="quick_services">Quick Services</string>
+    <string name="quick_links">Quick Links</string>
+
+    <!-- Services -->
+    <string name="room_service">Room Service</string>
+    <string name="dining">Dining</string>
+    <string name="events">Events</string>
+
+    <!-- Guest Quick Links -->
+    <string name="make_booking">Make a Booking</string>
+    <string name="track_booking">Track Booking</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="file_complaint">File a Complaint</string>
+
+    <!-- Staff Quick Links -->
+    <string name="request_leave">Request Leave</string>
+    <string name="request_advance">Request Advance</string>
+    <string name="view_schedule">View Work Schedule</string>
+
+
+    //AboutScreen
+    <string name="about_us">About Us</string>
+    <string name="back">Back</string>
+    <string name="home">Home</string>
+    <string name="about">About</string>
+    <string name="overview_title">Overview of The Cradle Hotels</string>
+    <string name="main_property">Main Property: The Cradle Tented Camp and Lodge – Lodwar</string>
+    <string name="main_property_content">Location: 5 km from Lodwar Airport... (full text)</string>
+
+
+        Location: 5 km from Lodwar Airport, Turkana County.
+
+        Accommodations: 15 luxury tents, 14 block rooms, and a Presidential Suite with A/C, TVs, minibars, and en-suite bathrooms.
+
+        Facilities: Restaurant (local/international cuisines), bar, conference hall (600 capacity), swimming pool, and sports bar.
+
+
+        <!-- ✅ Add these missing or erroneous ones -->
+        <string name="other_property">Other Property: The Cradle Akai EcoLodge – Kakuma</string>
+        <string name="other_property_content">Located in Kakuma, Turkana County. Part of The Cradle Hotels brand. Details coming soon.</string>
+
+        <string name="upcoming_project">Upcoming Project: Long’elech Beach – Lake Turkana</string>
+        <string name="upcoming_project_content">A new beach property is under development to strengthen the brand’s presence along Lake Turkana.</string>
+
+        <string name="leadership">Leadership</string>
+        <string name="leadership_content">Director: Dr. Wanjiku Ndungu. The Cradle has hosted distinguished guests including President William Ruto and the First Lady.</string>
+
+        <string name="establishment">Establishment</string>
+        <string name="establishment_content">Operational for several years, playing a vital role in Turkana’s hospitality sector.</string>
+
+        <string name="sustainability">Sustainability &amp; Community Engagement</string>
+        <string name="sustainability_content">
+        - Education: Sponsoring needy but bright students.
+        - Agriculture: Promoting kitchen gardens and irrigation.
+        - Livelihood: Supporting women’s groups in craft-based income projects like basket weaving.
+    </string>
+
+        <string name="activities">Activities &amp; Experiences</string>
+        <string name="activities_content">
+        - Cultural visits: Traditional dances and crafts.
+        - Historical landmarks: Turkana Boy Monument, Namorutunga.
+        - Nature &amp; Adventure: Hiking, rock climbing, water sports, and Central Island National Park trips.
+    </string>
+    </resources>
+
+    <!-- Add all other titles and content as needed -->
+
+
